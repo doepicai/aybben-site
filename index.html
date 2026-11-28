@@ -111,9 +111,10 @@ h2{font-size:clamp(25px,3.4vw,38px);font-weight:900;line-height:1.2;margin:6px 0
 details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 20px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:800;padding:15px 0}
 details p{color:var(--mute);padding-bottom:16px}
-.oss-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 14px;border-radius:999px;background:rgba(51,27,60,.72);border:1px solid rgba(255,203,82,.28);color:var(--mute);font-size:12.5px;font-weight:700;backdrop-filter:blur(8px);transition:border-color .15s,color .15s}
-.oss-pill:hover{border-color:var(--gold);color:var(--text)}
-.oss-pill em{font-style:normal;color:var(--gold)}
+.oss-pill{display:inline-flex;align-items:center;gap:6px;color:var(--mute);opacity:.78;font-size:12px;font-weight:500;transition:opacity .15s,color .15s}
+.oss-pill:hover{opacity:1;color:var(--text)}
+.oss-pill em{font-style:normal;color:var(--mute);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,203,82,.4)}
+.oss-pill:hover em{color:var(--gold);text-decoration-color:var(--gold)}
 .wallets{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .wallet{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:12px;transition:border-color .15s}
 .wallet:hover{border-color:rgba(255,203,82,.5)}
