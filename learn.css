@@ -1,0 +1,22 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#1c0f24;color:#fff4e6;font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-wrap:break-word}
+main{max-width:760px;margin:0 auto;padding:20px 18px 60px}
+a{color:#ffcb52}
+.top{display:flex;justify-content:space-between;gap:12px;margin-bottom:24px;font-weight:800}
+h1{font-size:30px;line-height:1.2;margin-bottom:10px}
+h2{font-size:23px;margin:34px 0 12px}
+p,.mute{color:#cdb3c4}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+td{border-bottom:1px solid #5a3560;padding:9px 6px;vertical-align:middle}
+.hy{font-family:"Noto Sans Armenian",Sylfaen,"Segoe UI",sans-serif;font-size:20px}
+button{font:inherit;color:inherit;background:#331b3c;border:1px solid #5a3560;border-radius:12px;padding:6px 14px;cursor:pointer;text-align:left}
+td button{max-width:100%}
+button:hover,button:focus-visible{border-color:#ffcb52}
+ul{padding-left:20px;color:#cdb3c4}
+#quiz{background:#27142f;border:1px solid #5a3560;border-radius:18px;padding:18px}
+#q{font-size:34px;margin:6px 0 12px}
+.opts{display:grid;gap:8px}
+.opts .ok{background:#1f6b48;border-color:#3cb979}
+.opts .no{background:#7a1f38;border-color:#d9355c}
+.cta{display:inline-block;margin-top:28px;background:#ffcb52;color:#3a1840;font-weight:900;border-radius:14px;padding:12px 22px;text-decoration:none}
+.more{display:flex;flex-wrap:wrap;gap:8px 18px}

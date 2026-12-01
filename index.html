@@ -6,6 +6,10 @@
 <title>AybBen: армянский язык в мини-играх · Learn Armenian</title>
 <meta name="description" content="AybBen учит современному армянскому в коротких мини-играх: алфавит, слова, грамматика и озвучка. Android, Windows, iOS. Learn Armenian through mini-games, in English or Russian.">
 <link rel="canonical" href="https://aybben.doepic.ai/">
+<link rel="alternate" hreflang="ru" href="https://aybben.doepic.ai/ru/">
+<link rel="alternate" hreflang="en" href="https://aybben.doepic.ai/en/">
+<link rel="alternate" hreflang="x-default" href="https://aybben.doepic.ai/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AybBen","url":"https://aybben.doepic.ai/","applicationCategory":"EducationalApplication","operatingSystem":"Android, Windows, iOS","inLanguage":["ru","en","hy"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"doepic.ai","url":"https://doepic.ai/"}}</script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aybben.doepic.ai/">
 <meta property="og:title" content="AybBen: learn Armenian through mini-games">
@@ -13,9 +17,9 @@
 <meta property="og:image" content="https://aybben.doepic.ai/img/social.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c0f24">
-<link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="preload" as="image" href="img/hero.webp">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" as="image" href="/img/hero.webp">
 <style>
 :root{--bg:#1c0f24;--bg2:#27142f;--card:#331b3c;--line:#5a3560;--text:#fff4e6;--mute:#cdb3c4;--gold:#ffcb52;--gold2:#e09a2b;--apricot:#ff9a55;--pom:#d9355c;--mint:#3cb979;--sky:#5b92d6;--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -40,7 +44,7 @@ nav .wrap{display:flex;align-items:center;gap:18px;height:62px}
 .soc svg{width:18px;height:18px}
 .lang{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:5px 12px;font-weight:800;font-size:13px}
 header{position:relative;min-height:min(900px,100svh);display:flex;align-items:center;padding:96px 0 60px;isolation:isolate}
-header .bg{position:absolute;inset:0;z-index:-2;background:url(img/hero.webp) center/cover}
+header .bg{position:absolute;inset:0;z-index:-2;background:url(/img/hero.webp) center/cover}
 header::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(28,15,36,.35),rgba(28,15,36,.25) 35%,rgba(28,15,36,.82) 72%,var(--bg))}
 .hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
 .hero .logo{width:min(520px,82vw);filter:drop-shadow(0 14px 34px rgba(60,10,30,.55));animation:float 6s ease-in-out infinite}
@@ -153,7 +157,7 @@ footer a{display:inline-block;margin:0 9px}
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="#top"><img src="img/apple-touch-icon.png" alt="" width="34" height="34">AybBen</a>
+  <a class="brand" href="#top"><img src="/img/apple-touch-icon.png" alt="" width="34" height="34">AybBen</a>
   <div class="menu"><a href="#try" data-t="n_try"></a><a href="#screens" data-t="n_screens"></a><a href="#course" data-t="n_course"></a><a href="#download" data-t="n_dl"></a><a href="#faq" data-t="n_faq"></a></div>
   <div class="soc">
     <a href="https://www.instagram.com/doepic.ai" target="_blank" rel="me noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/></g><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></a>
@@ -165,10 +169,10 @@ footer a{display:inline-block;margin:0 9px}
 
 <header id="top"><div class="bg"></div><div class="wrap hero">
   <a class="oss-pill" href="#donate"><span data-t="oss_top"></span> · <em data-t="oss_go"></em></a>
-  <img class="logo" src="img/logo.webp" alt="AybBen" width="720" height="313">
-  <h1 data-h="h1"></h1>
-  <p class="lead" data-t="lead"></p>
-  <div class="cta"><a class="btn p" id="main-dl" href="#download"></a><a class="btn s" href="#try" data-t="try_btn"></a></div>
+  <img class="logo" src="/img/logo.webp" alt="AybBen" width="720" height="313">
+  <h1 data-h="h1">Армянский, который <em>хочется</em> учить</h1>
+  <p class="lead" data-t="lead">AybBen превращает современный армянский в ленту коротких мини-игр: от первой буквы до разговора в ереванском кафе. Бесплатно, без рекламы и регистрации.</p>
+  <div class="cta"><a class="btn p" id="main-dl" href="#download"></a><a class="btn s" href="#try" data-t="try_btn"></a><a class="btn s" id="demo-link" href="/ru/demo/" data-t="demo_btn"></a></div>
   <div class="chips" id="chips"></div>
 </div></header>
 
@@ -176,7 +180,7 @@ footer a{display:inline-block;margin:0 9px}
 <div class="wrap stats" id="stats"></div>
 
 <section><div class="wrap split">
-  <img class="crew" src="img/crew.webp" alt="" loading="lazy" width="1100" height="726">
+  <img class="crew" src="/img/crew.webp" alt="" loading="lazy" width="1100" height="726">
   <div><p class="kicker" data-t="k_why"></p><h2 data-t="why_h"></h2><p class="sub" data-t="why_p"></p><div class="chips" style="justify-content:flex-start" id="why"></div></div>
 </div></section>
 
@@ -199,9 +203,9 @@ footer a{display:inline-block;margin:0 9px}
 <section class="band" id="theater"><div class="wrap">
   <p class="kicker" data-t="k_th"></p><h2 data-t="th_h"></h2><p class="sub" data-t="th_p"></p>
   <div class="plays">
-    <figure><img src="img/theater-persian.webp" alt="" loading="lazy" width="520" height="650"><figcaption><small data-t="th1_era"></small><b data-t="th1"></b></figcaption></figure>
-    <figure><img src="img/theater-mashtots.webp" alt="" loading="lazy" width="520" height="650"><figcaption><small data-t="th2_era"></small><b data-t="th2"></b></figcaption></figure>
-    <figure><img src="img/theater-msho.webp" alt="" loading="lazy" width="520" height="650"><figcaption><small data-t="th3_era"></small><b data-t="th3"></b></figcaption></figure>
+    <figure><img src="/img/theater-persian.webp" alt="" loading="lazy" width="520" height="650"><figcaption><small data-t="th1_era"></small><b data-t="th1"></b></figcaption></figure>
+    <figure><img src="/img/theater-mashtots.webp" alt="" loading="lazy" width="520" height="650"><figcaption><small data-t="th2_era"></small><b data-t="th2"></b></figcaption></figure>
+    <figure><img src="/img/theater-msho.webp" alt="" loading="lazy" width="520" height="650"><figcaption><small data-t="th3_era"></small><b data-t="th3"></b></figcaption></figure>
   </div>
 </div></section>
 
@@ -216,7 +220,12 @@ footer a{display:inline-block;margin:0 9px}
   <p style="text-align:center;margin-top:16px"><a href="https://github.com/doepicai/aybben-site/releases/latest" target="_blank" rel="noopener" data-t="notes"></a></p>
   <div class="tabs" id="tabs" role="tablist"></div>
   <div class="steps" id="steps"></div>
-  <p style="text-align:center;margin-top:16px"><a id="guide" href="install.html"></a></p>
+  <p style="text-align:center;margin-top:16px"><a id="guide" href="/install.html"></a></p>
+</div></section>
+
+<section id="learn"><div class="wrap">
+  <h2 data-t="learn_h"></h2>
+  <div class="chips" style="justify-content:flex-start" id="learn-links"></div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -245,7 +254,8 @@ footer a{display:inline-block;margin:0 9px}
 
 <footer><div class="wrap">AybBen · <span data-t="foot"></span><br><span style="display:inline-block;margin-top:8px"><a href="https://doepic.ai">doepic.ai</a><a href="https://www.instagram.com/doepic.ai" target="_blank" rel="me noopener">Instagram</a><a href="https://github.com/doepicai" target="_blank" rel="me noopener">GitHub</a><a href="https://github.com/arsenikt" target="_blank" rel="me noopener">GitHub · arsenikt</a><a href="https://www.linkedin.com/in/arsenik/" target="_blank" rel="me noopener">LinkedIn</a><a href="#download" data-t="n_dl"></a><a href="#top" data-t="up"></a></span></div></footer>
 
-<script src="data.js"></script>
+<script src="/data.js"></script>
+<script src="/learn-index.js"></script>
 <script>
 /* Файлы выпусков лежат в релизах репозитория сайта. */
 const REPO="doepicai/aybben-site";
@@ -256,7 +266,7 @@ const OS=[
 ];
 const SCREENS=["home","feed","path","unit","deck","vocab","progress"];
 const I={
-ru:{n_try:"Попробовать",n_screens:"Экраны",n_course:"Курс",n_dl:"Скачать",n_faq:"Вопросы",
+ru:{demo_btn:"Тест: 5 вывесок",learn_h:"Армянский по темам",n_try:"Попробовать",n_screens:"Экраны",n_course:"Курс",n_dl:"Скачать",n_faq:"Вопросы",
  h1:"Армянский, который <em>хочется</em> учить",
  lead:"AybBen превращает современный армянский в ленту коротких мини-игр: от первой буквы до разговора в ереванском кафе. Бесплатно, без рекламы и регистрации.",
  try_btn:"Услышать армянский",chips:["Работает офлайн","Без аккаунтов","Женский и мужской голос","Русский и English"],
@@ -279,7 +289,7 @@ ru:{n_try:"Попробовать",n_screens:"Экраны",n_course:"Курс",
  faq:[["Это бесплатно?","Да. В игре нет рекламы, покупок и регистрации."],["Какой армянский здесь учат?","Восточный армянский, на котором говорят в Армении, вместе с разговорными формами Еревана."],["Можно учить на английском?","Да. Язык выбирается по языку системы, а в настройках его можно поменять на русский или английский."],["Нужен ли интернет?","Нет. Картинки, озвучка и курс уже внутри приложения."],["Почему на iPhone нужна отдельная программа?","AybBen пока не опубликован в App Store, поэтому ставится через AltStore или Sideloadly."]],
  oss_top:"Бесплатно · Open-source",oss_go:"Поддержать →",k_don:"Поддержка",don_h:"Поддержать проект",don_p:"AybBen бесплатный, с открытым кодом и без рекламы. Если игра помогла с армянским, можно поддержать автора.",copy:"Копировать",copied:"Готово",copy_err:"Ошибка",
  foot:"армянский в мини-играх",up:"Наверх ↑"},
-en:{n_try:"Try it",n_screens:"Screens",n_course:"Course",n_dl:"Download",n_faq:"FAQ",
+en:{demo_btn:"Quiz: 5 signs",learn_h:"Armenian by topic",n_try:"Try it",n_screens:"Screens",n_course:"Course",n_dl:"Download",n_faq:"FAQ",
  h1:"Armenian you will actually <em>want</em> to learn",
  lead:"AybBen turns modern Armenian into a feed of short mini-games, from your first letter to a chat in a Yerevan café. Free, with no ads and no sign-up.",
  try_btn:"Hear some Armenian",chips:["Works offline","No accounts","Female and male voice","English and Русский"],
@@ -307,7 +317,9 @@ en:{n_try:"Try it",n_screens:"Screens",n_course:"Course",n_dl:"Download",n_faq:"
 const RU=["ru","be","kk","ky","tg"];
 const store={get:()=>{try{return localStorage.getItem("lang")}catch(e){return null}},set:v=>{try{localStorage.setItem("lang",v)}catch(e){}}};
 const asked=new URLSearchParams(location.search).get("lang");
-let L=[asked,store.get()].find(v=>v==="ru"||v==="en")||(RU.includes((navigator.language||"en").slice(0,2).toLowerCase())?"ru":"en");
+/* /ru/ и /en/ — отдельные адреса: язык задаёт путь. */
+const fixed=(location.pathname.match(/^\/(ru|en)\//)||[])[1];
+let L=[fixed,asked,store.get()].find(v=>v==="ru"||v==="en")||(RU.includes((navigator.language||"en").slice(0,2).toLowerCase())?"ru":"en");
 const ua=navigator.userAgent;
 const MINE=/android/i.test(ua)?"android":/iphone|ipad|ipod/i.test(ua)||(/mac/i.test(ua)&&navigator.maxTouchPoints>1)?"ios":/windows/i.test(ua)?"windows":null;
 let tab=MINE||"android", release=null;
@@ -330,7 +342,7 @@ function renderDownload(){
 function renderSteps(){
   el("#tabs",OS.map(o=>`<button type="button" role="tab" aria-selected="${o.id===tab}" data-os="${o.id}">${o.name}</button>`).join(""));
   el("#steps",I[L].steps[tab].map(([h,p])=>`<div class="step"><h3>${h}</h3><p>${p}</p></div>`).join(""));
-  const g=$("#guide");g.hidden=tab==="windows";g.textContent=I[L].guide;g.href=`install.html?lang=${L}#${tab}`;
+  const g=$("#guide");g.hidden=tab==="windows";g.textContent=I[L].guide;g.href=`/install.html?lang=${L}#${tab}`;
 }
 function render(){
   const t=I[L];
@@ -342,12 +354,14 @@ function render(){
   el("#chips",t.chips.map(c=>`<span>${c}</span>`).join(""));
   el("#why",t.why.map(c=>`<span>${c}</span>`).join(""));
   el("#stats",t.stats.map(([n,s])=>`<div class="stat"><b>${n}</b><span>${s}</span></div>`).join(""));
-  el("#feats",t.feats.map(([i,h,p])=>`<article class="feat"><img src="img/feat-${i}.webp" alt="" loading="lazy"><h3>${h}</h3><p>${p}</p></article>`).join(""));
+  el("#feats",t.feats.map(([i,h,p])=>`<article class="feat"><img src="/img/feat-${i}.webp" alt="" loading="lazy"><h3>${h}</h3><p>${p}</p></article>`).join(""));
   el("#letters",LETTERS.map(l=>`<button type="button" class="hy" data-a="${l.a}">${l.hy}</button>`).join(""));
   el("#words",WORDS.map(w=>`<button type="button" class="word" data-a="${w.a}"><div class="e" aria-hidden="true">${w.e}</div><b class="hy" lang="hy">${w.hy}</b><i>${w.tr}</i><span>${w[L]}</span></button>`).join(""));
-  el("#rail",SCREENS.map(s=>`<figure><img src="img/screens/${L}_${s}.webp" alt="${t.shots[s]}" loading="lazy" width="430" height="851"><figcaption>${t.shots[s]}</figcaption></figure>`).join(""));
-  el("#secs",SECTIONS.map(s=>`<div class="sec"><img src="img/sec/${s.id}.webp" alt="" loading="lazy" width="46" height="46"><div><b>${s[L]}</b><small>${s["d"+L]} · ${s.n} ${t.topics}</small></div></div>`).join(""));
+  el("#rail",SCREENS.map(s=>`<figure><img src="/img/screens/${L}_${s}.webp" alt="${t.shots[s]}" loading="lazy" width="430" height="851"><figcaption>${t.shots[s]}</figcaption></figure>`).join(""));
+  el("#secs",SECTIONS.map(s=>`<div class="sec"><img src="/img/sec/${s.id}.webp" alt="" loading="lazy" width="46" height="46"><div><b>${s[L]}</b><small>${s["d"+L]} · ${s.n} ${t.topics}</small></div></div>`).join(""));
   el("#qa",t.faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join(""));
+  el("#learn-links",LEARN[L].map(([s,n])=>`<a class="btn s" href="/${L}/${s}/">${n}</a>`).join(""));
+  $("#demo-link").href=`/${L}/demo/`;
   renderDownload();renderSteps();
 }
 let audio=null, lit=null;
@@ -357,7 +371,7 @@ document.addEventListener("click",e=>{
     if(audio) audio.pause();
     if(lit) lit.classList.remove("playing");
     lit=say;say.classList.add("playing");
-    audio=new Audio(say.dataset.a);
+    audio=new Audio("/"+say.dataset.a);
     const off=()=>say.classList.remove("playing");
     audio.onended=off;audio.play().catch(off);
   }
@@ -392,7 +406,7 @@ if(!("CommandEvent" in window)){
     if(target)copyEl(btn,target);
   });
 }
-$("#lang").onclick=()=>{L=L==="ru"?"en":"ru";store.set(L);render()};
+$("#lang").onclick=()=>{L=L==="ru"?"en":"ru";store.set(L);if(fixed)location.href=`/${L}/${location.hash}`;else render()};
 render();
 fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(r=>r.ok?r.json():null).then(r=>{if(r&&r.assets){release=r;renderDownload()}}).catch(()=>{});
 </script>
